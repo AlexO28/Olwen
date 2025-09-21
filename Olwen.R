@@ -1,0 +1,7 @@
+library(data.table)
+library(fasttime)
+library(lubridate)
+library(shiny)
+options(shiny.port = 239)
+source("\\\\192.168.1.204\\share\\People\\Алексей\\Olwen\\CalculateRepos.R")
+runApp("\\\\192.168.1.204\\share\\People\\Алексей\\Olwen", launch.browser=TRUE)
